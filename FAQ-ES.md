@@ -41,7 +41,7 @@ Los sensores NDIR pueden tener un tiempo de respuesta de hasta casi 120 segundos
 <details>
 <summary><b>Tengo la calibración automática activada (algoritmo ABC) y no me funciona. ¿Qué ocurre?</b></summary>
 Para que funcione la calibración automática necesitas que la habitación dónde se encuentra el sensor esté desocupada de vez en cuando en un mismo día.
-[Aquí](https://senseair.com/knowledge/sensor-technology/technology/senseair-abc-algorithm/) encontrarás una buena explicación de su funcionamiento.
+[[Aquí|https://senseair.com/knowledge/sensor-technology/technology/senseair-abc-algorithm/]] encontrarás una buena explicación de su funcionamiento.
 </details>
 
 <details>
