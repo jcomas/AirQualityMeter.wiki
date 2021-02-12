@@ -49,3 +49,10 @@ Para que funcione la calibración automática necesitas que la habitación dónd
 Debes llevar el sensor al aire libre, lejos de vehículos y de cualquier contaminación y tú no puedes estar cerca de él, déjalo como mínimo 20 minutos. Si tienes varios sensores y quieres que todos marquen medidas parecidas déjalos más tiempo a fuera, por ejemplo, 48 horas.
 La calibración se debe hacer a la altitud del nivel del mar y si eso no es posible, entonces debes entrar la presión atmosférica a la cual te encuentras.
 </details>
+
+<details>
+<summary><b>¿Cómo manipular y colocar el sensor de medición de CO2?</b></summary>
+Primero debes manejarlo con cuidado ya que es sensible a la corriente electrostática. No toques ninguna parte del sensor ni hagas fuerza sobre él, cógelo por los laterales sin tocar ninguna parte metálica ni conductora.
+
+Cuando sueldes el sensor a la base de tu placa debes dejar cierto espacio, aproximadamente 1,5 mm. Coloca el sensor alejado de fuentes de calor como pueden ser la batería del equipo, una pantalla u otros chips que desprendan calor.
+</details>
