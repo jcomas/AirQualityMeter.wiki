@@ -4,8 +4,8 @@ Para este caso, tendrías que seleccionar un sensor del tipo NDIR.
 </details>
 
 <details>
-<summary><b>¿Qué sensor me recomendarías para un proyecto en Arduino o utilizando ESPHome?</b></summary>
-Para estos entornos, los sensores que mejor están soportados son: SenseAir S8 LP (004-0-0053), SenseAir Sunrise (006-0-0002), Sensirion SCD30 y Winsen MH-Z19.
+<summary><b>¿Qué sensor me recomendarías para un proyecto en Arduino o utilizando ESPEasy/ESPHome?</b></summary>
+Para estos entornos, los sensores que mejor están soportados son: SenseAir S8 LP (004-0-0053) y Winsen MH-Z19.
 </details>
 
 <details>
