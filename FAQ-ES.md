@@ -53,6 +53,6 @@ La calibración se debe hacer a la altitud del nivel del mar y si eso no es posi
 <details>
 <summary><b>¿Cómo manipular y colocar el sensor de medición de CO2?</b></summary>
 Primero debes manejarlo con cuidado ya que es sensible a la corriente electrostática. No toques ninguna parte del sensor ni hagas fuerza sobre él, cógelo por los laterales sin tocar ninguna parte metálica ni conductora.
-<br />
+<br><br>
 Cuando sueldes el sensor a la base de tu placa debes dejar cierto espacio, aproximadamente 1,5 mm. Coloca el sensor alejado de fuentes de calor como pueden ser la batería del equipo, una pantalla u otros chips que desprendan calor.
 </details>
