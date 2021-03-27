@@ -56,3 +56,8 @@ Primero debes manejarlo con cuidado ya que es sensible a la corriente electrost�
 <br><br>
 Cuando sueldes el sensor a la base de tu placa debes dejar cierto espacio, aproximadamente 1,5 mm. Coloca el sensor alejado de fuentes de calor como pueden ser la batería del equipo, una pantalla u otros chips que desprendan calor.
 </details>
+
+<details>
+<summary><b>¿Qué le afecta al sensor de CO2?</b></summary>
+Los sensores de CO2 no deberían estar expuestos a una humedad alta ni a oxidaciones como la producida por el agua u otros gases oxidantes o ácidos. Si la calibración automática ABC está activada y el sensor empieza a dar valores por debajo de 400ppm, ésta se debe desactivar momentáneamente y volverla a activar cuando recupere los 400ppm o más.
+</details>
